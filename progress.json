@@ -1,1 +1,1 @@
-{"state": "running", "total": 18, "done": 16, "current": "cnap", "startedAt": "2026-11-22T07:30:32+00:00", "updatedAt": "2026-11-22T08:38:08+00:00", "elapsedSec": 4056, "remainingSec": 507}
+{"state": "done", "total": 18, "done": 18, "current": "", "startedAt": "2026-11-22T07:30:32+00:00", "updatedAt": "2026-11-22T08:41:04+00:00", "elapsedSec": 4231, "remainingSec": 0}
